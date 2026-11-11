@@ -1,0 +1,3 @@
+Welcome to the Tapo Ultimate Notifications for Home Assistant
+
+<a href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgist.github.com%2Fbrlomba1%2F6c43a538c94a523177eb390c7acf6e41" target="_blank" rel="noreferrer noopener"><img src="https://my.home-assistant.io/badges/blueprint_import.svg" alt="Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled." /></a>
